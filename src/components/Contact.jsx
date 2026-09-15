@@ -1,6 +1,5 @@
 import React, { useRef, useState } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import emailjs from '@emailjs/browser';
 import { emailjsConfig, personalInfo, socialLinks } from '../data/portfolioData';
 
 const Contact = () => {
@@ -35,6 +34,7 @@ const Contact = () => {
     }
 
     try {
+      const { default: emailjs } = await import('@emailjs/browser');
       await emailjs.sendForm(
         emailjsConfig.serviceId,
         emailjsConfig.templateId,

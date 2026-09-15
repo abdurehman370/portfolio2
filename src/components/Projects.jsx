@@ -127,6 +127,7 @@ const ProjectCard = ({ project, aosDelay, onImageClick }) => (
                     alt={img.caption} 
                     className="w-full h-full object-cover"
                     loading="lazy"
+                    decoding="async"
                   />
                   <div className="absolute inset-0 bg-black/40 opacity-0 group-hover/thumb:opacity-100 flex items-center justify-center transition-all duration-300">
                     <MaximizeIcon />

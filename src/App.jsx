@@ -1,15 +1,17 @@
-import React from 'react'
+import React, { Suspense, lazy } from 'react'
 import Preloader from './components/Preloader'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import About from './components/About'
-import TechnicalSkills from './components/TechnicalSkills'
-import Services from './components/Services'
-import Projects from './components/Projects'
-import Experience from './components/Experience'
-import SoftSkills from './components/SoftSkills'
-import Contact from './components/Contact'
-import Footer from './components/Footer'
+import LazySection from './components/LazySection'
+
+const About = lazy(() => import('./components/About'))
+const TechnicalSkills = lazy(() => import('./components/TechnicalSkills'))
+const Services = lazy(() => import('./components/Services'))
+const Projects = lazy(() => import('./components/Projects'))
+const Experience = lazy(() => import('./components/Experience'))
+const SoftSkills = lazy(() => import('./components/SoftSkills'))
+const Contact = lazy(() => import('./components/Contact'))
+const Footer = lazy(() => import('./components/Footer'))
 
 function App() {
   return (
@@ -17,14 +19,16 @@ function App() {
       <Preloader />
       <Navbar />
       <Hero />
-      <About />
-      <TechnicalSkills />
-      <Services />
-      <Projects />
-      <Experience />
-      <SoftSkills />
-      <Contact />
-      <Footer />
+      <Suspense fallback={null}>
+        <LazySection><About /></LazySection>
+        <LazySection><TechnicalSkills /></LazySection>
+        <LazySection><Services /></LazySection>
+        <LazySection><Projects /></LazySection>
+        <LazySection><Experience /></LazySection>
+        <LazySection><SoftSkills /></LazySection>
+        <LazySection><Contact /></LazySection>
+        <LazySection><Footer /></LazySection>
+      </Suspense>
     </>
   )
 }

@@ -6,5 +6,15 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   base: '/portfolio2/',
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('framer-motion')) return 'vendor-motion';
+          if (id.includes('node_modules/aos')) return 'vendor-aos';
+        },
+      },
+    },
+  },
 })
 

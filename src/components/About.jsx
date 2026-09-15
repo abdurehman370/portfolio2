@@ -1,5 +1,5 @@
 import React from 'react';
-import stackImage from '../assets/about/abdur-rehman-avatar.png';
+import stackImage from '../assets/about/abdur-rehman-avatar.webp';
 import { aboutContent } from '../data/portfolioData';
 
 // Tech stack SVG icons rendered inline for crisp rendering
@@ -62,6 +62,9 @@ const About = () => {
                   src={stackImage} 
                   alt="Abdur Rehman — Software Engineer" 
                   className="w-full h-full object-cover object-top"
+                  loading="lazy"
+                  decoding="async"
+                  fetchPriority="low"
                 />
               </div>
             </div>

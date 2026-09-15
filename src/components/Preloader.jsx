@@ -6,13 +6,30 @@ const Preloader = () => {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    // Wait for the water fill animation (1.5s) + a small pause (0.5s)
-    // before the shutter goes up smoothly.
-    const timer = setTimeout(() => {
-      setIsLoading(false);
-    }, 2200);
-    
-    return () => clearTimeout(timer);
+    const minDisplay = 1800;
+    const maxDisplay = 2200;
+    const start = Date.now();
+    let dismissed = false;
+
+    const dismiss = () => {
+      if (dismissed) return;
+      dismissed = true;
+      const remaining = Math.max(0, minDisplay - (Date.now() - start));
+      setTimeout(() => setIsLoading(false), remaining);
+    };
+
+    if (document.readyState === 'complete') {
+      dismiss();
+    } else {
+      window.addEventListener('load', dismiss, { once: true });
+    }
+
+    const fallback = setTimeout(dismiss, maxDisplay);
+
+    return () => {
+      window.removeEventListener('load', dismiss);
+      clearTimeout(fallback);
+    };
   }, []);
 
   return (
