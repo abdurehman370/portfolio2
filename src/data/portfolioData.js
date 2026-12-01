@@ -1,22 +1,22 @@
 // ============================================================
-// portfolioData.js — Centralized configuration for Abdur Rehman's Portfolio
+// portfolioData.js — Centralized configuration for AbdulRehman's Portfolio
 // All external links, personal info, and content in one place.
 // Update this file to change any content across the entire site.
 // ============================================================
 
 export const personalInfo = {
-  name: "Abdur Rehman",
-  firstName: "Abdur Rehman",
-  brandName: "Abdur Rehman",
+  name: "AbdulRehman",
+  firstName: "AbdulRehman",
+  brandName: "AbdulRehman",
   title: "Software Engineer & Full-Stack Developer",
   location: "Karachi, Pakistan",
-  phone: "+92 324 2479661",
+  phone: "+92 3162890203",
   emails: {
     primary: "pc18050.abdurehman@gmail.com",
   },
   summary:
     "Software Engineer with hands-on experience building web, mobile, and e-commerce applications. Skilled in React, Next.js, Node.js, Remix, SQL, API integrations, automation, and web scraping. Built production-ready Shopify apps, internal business tools, and data-driven platforms with a focus on clean implementation and practical problem-solving.",
-  resumeUrl: "./Abdur_Rehman_Resume.pdf",
+  resumeUrl: "./AbdulRehman_Resume.pdf",
 };
 
 export const socialLinks = {
@@ -25,21 +25,21 @@ export const socialLinks = {
 };
 
 export const heroContent = {
-  greeting: "Hi, I'm Abdur Rehman",
+  greeting: "Hi, I'm AbdulRehman",
   titleHighlight: "Software Engineer",
   subtitle:
     "Building practical software that solves real business problems. Focused on full-stack web development, APIs, automation, and e-commerce systems.",
   ctaPrimary: { text: "View My Work", href: "#projects" },
   ctaSecondary: {
     text: "Contact Me",
-    href: "mailto:pc18050.abdurehman@gmail.com?subject=Hiring Inquiry – Portfolio&body=Hello Abdur Rehman,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,",
+    href: "mailto:pc18050.abdurehman@gmail.com?subject=Hiring Inquiry – Portfolio&body=Hello AbdulRehman,%0D%0A%0D%0AI came across your portfolio and would like to discuss an opportunity with you.%0D%0A%0D%0ALooking forward to hearing from you.%0D%0ABest Regards,",
   },
-  ctaResume: { text: "Download Resume", href: "./Abdur_Rehman_Resume.pdf" },
+  ctaResume: { text: "Download Resume", href: "./AbdulRehman_Resume.pdf" },
 };
 
 export const aboutContent = {
   heading: "Hello!",
-  bio: `Hi, my name is <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">Abdur Rehman</span>, a Software Engineer based in Karachi, Pakistan, dedicated to crafting clean, functional, and highly scalable web and mobile applications. I have hands-on experience building Shopify apps, internal tools, and automation workflows with a focus on clean frontend experiences and reliable backend logic.`,
+  bio: `Hi, my name is <span class="text-black text-xl font-black mx-1 tracking-wide uppercase">AbdulRehman</span>, a Software Engineer based in Karachi, Pakistan, dedicated to crafting clean, functional, and highly scalable web and mobile applications. I have hands-on experience building Shopify apps, internal tools, and automation workflows with a focus on clean frontend experiences and reliable backend logic.`,
   techStack: ["React", "Node.js", "Python"],
 };
 
@@ -165,10 +165,10 @@ export const softSkillsList = [
 // Projects Data (includes screenshots and features)
 export const projects = [
   {
-    id: "i-car",
+    id: "carq",
     number: "01",
     badge: "🚗 Featured Platform",
-    title: "I-Car Evaluation Platform",
+    title: "Carq Evaluation Platform",
     description:
       "Real-time vehicle price evaluation platform targeting UAE, Lebanon, and European markets. Integrated AI price predictions and listing scraping workflows, leveraging Redis and BullMQ for high-performance alerts and cron-style scheduled background tasks.",
     techTags: [
@@ -311,7 +311,7 @@ export const projects = [
 export const education = {
   degree: "BSCS (Bachelor of Science in Computer Science)",
   institution: "Bahria University, Karachi",
-  cgpa: "3.4 / 4.0",
+  cgpa: "3.36 / 4.0",
   graduation: "Completed",
   focus: "Software engineering, data structures, and web technologies.",
 };
@@ -322,8 +322,8 @@ export const footerContent = {
     "React · Remix · Node.js",
     "Full-Stack Applications",
   ],
-  credential: "Bahria University · BSCS · GPA 3.4",
-  copyright: `© ${new Date().getFullYear()} Abdur Rehman | Built with React`,
+  credential: "Bahria University · BSCS · GPA 3.36",
+  copyright: `© ${new Date().getFullYear()} AbdulRehman | Built with React`,
 };
 
 // EmailJS Configuration

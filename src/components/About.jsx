@@ -60,7 +60,7 @@ const About = () => {
               <div className="w-full aspect-[3/4] overflow-hidden rounded-xl bg-gray-800 border-2 border-transparent">
                 <img 
                   src={stackImage} 
-                  alt="Abdur Rehman — Software Engineer" 
+                  alt="AbdulRehman — Software Engineer" 
                   className="w-full h-full object-cover object-top"
                   loading="lazy"
                   decoding="async"

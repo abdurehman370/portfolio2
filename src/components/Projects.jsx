@@ -179,7 +179,7 @@ const ProjectCard = ({ project, aosDelay, onImageClick }) => (
           </a>
         )}
 
-        {/* Scraping Demo (I-Car) */}
+        {/* Scraping Demo (Carq) */}
         {project.links.demo1 && (
           <a 
             href={project.links.demo1}
@@ -192,7 +192,7 @@ const ProjectCard = ({ project, aosDelay, onImageClick }) => (
           </a>
         )}
 
-        {/* Pricing Demo (I-Car) */}
+        {/* Pricing Demo (Carq) */}
         {project.links.demo2 && (
           <a 
             href={project.links.demo2}
